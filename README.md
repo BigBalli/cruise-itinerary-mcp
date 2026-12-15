@@ -29,8 +29,10 @@ All tools are read-only (`readOnlyHint: true`). Each returns the same JSON as th
 | `resolve_entity` | A port, ship or cruise line name, however spelt, to the id the other tools take | Free |
 | `cruise_price_index` | The weekly Cruise Price Index: latest 12 weeks (Free), or a full series by line, cabin and segment (Business) | Free / Business |
 | `search_sailings` | Upcoming sailings by ship, line, port, departure port, region, dates, length and fare, with the latest weekly fares | Hobby (Free: 10 trial calls a month) |
-| `get_itinerary` | A sailing's dated day-by-day itinerary, or a cruise's stop list | Hobby (Free: 10 trial calls a month) |
-| `get_price_history` | Every weekly fare snapshot of one sailing | Business (Free: 10 trial calls a month) |
+| `get_itinerary` | A sailing's dated day-by-day itinerary, or a cruise's stop list; calls at covered US ports also carry the ship's typical arrival and departure and its usual terminal | Hobby (Free: 10 trial calls a month) |
+| `get_price_history` | Every weekly fare snapshot of one sailing | Developer (Free: 10 trial calls a month) |
+| `find_port_ferries` | Ferries a passenger can take during a port call, and whether they get back in time | Hobby |
+| `get_port_actual_calls` | The calls ships actually made at a US port, from AIS ship tracking: arrival, departure, time alongside and berth | Business |
 | `port_month_capacity` | Ship-days, distinct ships and berths at one port, month by month | Business |
 
 A free account (an email address, no card) includes 500 calls a month. Every successful tool call counts as one API call. A tool above your plan answers with a short message, a link to [pricing](https://cruise-itinerary.com/pricing) and, when the call named a sailing or cruise, a link to its free page on [Cruiseable](https://cruiseable.co).

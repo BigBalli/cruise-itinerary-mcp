@@ -2,8 +2,8 @@
   "name": "cruise-itinerary",
   "displayName": "Cruise Itinerary",
   "icon": "./assets/icon-512.png",
-  "version": "1.0.0",
-  "description": "Cruise lines, ships, ports, upcoming sailings, day-by-day itineraries, weekly fare history, monthly port capacity and the Cruise Price Index, through the Cruise Itinerary MCP server, plus a research skill that knows the data's caveats.",
+  "version": "1.4.0",
+  "description": "Cruise lines, ships, ports, upcoming sailings, day-by-day itineraries, weekly fare history, ferries during port calls, observed arrivals and departures at US ports, monthly port capacity and the Cruise Price Index, through the Cruise Itinerary MCP server, plus a research skill that knows the data's caveats.",
   "author": {
     "name": "Cruise Itinerary",
     "email": "hello@cruise-itinerary.com",
